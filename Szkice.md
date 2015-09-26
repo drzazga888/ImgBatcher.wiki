@@ -1,5 +1,3 @@
-# Szkice
-
 Ekran główny (widziany na początku):
 
 ![main](http://imageshack.com/a/img538/8036/KwsLxb.png)
