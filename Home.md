@@ -1,4 +1,3 @@
 # Witaj na wiki ImgBatcher-a!
 
-## Dla wykonawcy interfejsu:
-Szkice interfejsu
+Szkice interfejscu są w zakładce "Szkice"
